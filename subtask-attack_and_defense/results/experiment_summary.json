@@ -1,0 +1,600 @@
+{
+  "dataset": {
+    "file": "E:\\Python-Project\\Project_H381\\attack_defense\\data\\deepmimo_3class.npz",
+    "n_train": 6300,
+    "n_val": 1350,
+    "n_test": 1350
+  },
+  "seed": 2026,
+  "models": {
+    "M0": {
+      "feats": [
+        "rssi",
+        "path_loss",
+        "delay_spread",
+        "doppler",
+        "snr",
+        "rsrp"
+      ]
+    },
+    "M1": {
+      "feats": [
+        "rssi",
+        "rsrp",
+        "path_loss",
+        "delay_spread",
+        "doppler",
+        "snr",
+        "sinr"
+      ]
+    },
+    "M2": {
+      "feats": [
+        "rssi",
+        "rsrp",
+        "path_loss",
+        "delay_spread",
+        "doppler",
+        "snr",
+        "sinr",
+        "rssi_rsrp",
+        "sinr_snr",
+        "snr_pl",
+        "rsrp_pl",
+        "log_ds",
+        "csi_papr",
+        "csi_peak",
+        "csi_nz",
+        "csi_ds",
+        "csi_first",
+        "csi_flat",
+        "csi_phasecv"
+      ],
+      "threshold": 0.4600000000000001,
+      "temperature": 0.5
+    }
+  },
+  "clean": {
+    "M0": {
+      "accuracy": 0.9281481481481482,
+      "f1_macro": 0.9288911183791223,
+      "f1_weighted": 0.9288911183791222,
+      "detection_rate": 0.9144444444444444,
+      "false_alarm_rate": 0.028888888888888888,
+      "per_class_recall": {
+        "normal": 0.9711111111111111,
+        "obstacle": 0.8888888888888888,
+        "interference": 0.9244444444444444
+      },
+      "per_class_f1": {
+        "normal": 0.9066390041493776,
+        "obstacle": 0.9269988412514485,
+        "interference": 0.9530355097365406
+      },
+      "confusion_matrix": [
+        [
+          437,
+          10,
+          3
+        ],
+        [
+          46,
+          400,
+          4
+        ],
+        [
+          31,
+          3,
+          416
+        ]
+      ],
+      "temperature": 0.5,
+      "threshold": 0.5900000000000002
+    },
+    "M1": {
+      "accuracy": 0.965925925925926,
+      "f1_macro": 0.9659377319087376,
+      "f1_weighted": 0.9659377319087376,
+      "detection_rate": 0.97,
+      "false_alarm_rate": 0.04,
+      "per_class_recall": {
+        "normal": 0.96,
+        "obstacle": 0.94,
+        "interference": 0.9977777777777778
+      },
+      "per_class_f1": {
+        "normal": 0.9504950495049505,
+        "obstacle": 0.9484304932735426,
+        "interference": 0.9988876529477196
+      },
+      "confusion_matrix": [
+        [
+          432,
+          18,
+          0
+        ],
+        [
+          27,
+          423,
+          0
+        ],
+        [
+          0,
+          1,
+          449
+        ]
+      ],
+      "temperature": 0.5,
+      "threshold": 0.5100000000000001
+    },
+    "M2": {
+      "accuracy": 0.9748148148148148,
+      "f1_macro": 0.9748269623606326,
+      "f1_weighted": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333,
+      "per_class_recall": {
+        "normal": 0.9666666666666667,
+        "obstacle": 0.96,
+        "interference": 0.9977777777777778
+      },
+      "per_class_f1": {
+        "normal": 0.9634551495016611,
+        "obstacle": 0.9621380846325167,
+        "interference": 0.9988876529477196
+      },
+      "confusion_matrix": [
+        [
+          435,
+          15,
+          0
+        ],
+        [
+          18,
+          432,
+          0
+        ],
+        [
+          0,
+          1,
+          449
+        ]
+      ],
+      "temperature": 0.5,
+      "threshold": 0.4600000000000001,
+      "ece": 0.009521693035408313
+    }
+  },
+  "m2_operating_points": {
+    "0.1_f1": {
+      "tau": 0.4600000000000001,
+      "f1_macro": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333
+    },
+    "0.1_det": {
+      "tau": 0.21000000000000002,
+      "f1_macro": 0.9636989648042814,
+      "detection_rate": 0.9888888888888889,
+      "false_alarm_rate": 0.08444444444444445
+    },
+    "0.05_f1": {
+      "tau": 0.4600000000000001,
+      "f1_macro": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333
+    },
+    "0.05_det": {
+      "tau": 0.34,
+      "f1_macro": 0.9689064974548088,
+      "detection_rate": 0.9811111111111112,
+      "false_alarm_rate": 0.05333333333333334
+    },
+    "0.03_f1": {
+      "tau": 0.4600000000000001,
+      "f1_macro": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333
+    },
+    "0.03_det": {
+      "tau": 0.44000000000000006,
+      "f1_macro": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333
+    }
+  },
+  "m2_per_seed": [
+    {
+      "seed": 7,
+      "f1_macro": 0.9740871642713799,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.035555555555555556
+    },
+    {
+      "seed": 17,
+      "f1_macro": 0.9726073900502757,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.04
+    },
+    {
+      "seed": 27,
+      "f1_macro": 0.9741003767981958,
+      "detection_rate": 0.9811111111111112,
+      "false_alarm_rate": 0.035555555555555556
+    },
+    {
+      "seed": 37,
+      "f1_macro": 0.9740871642713799,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.035555555555555556
+    },
+    {
+      "seed": 47,
+      "f1_macro": 0.9696644801281283,
+      "detection_rate": 0.9811111111111112,
+      "false_alarm_rate": 0.04888888888888889
+    }
+  ],
+  "evasion_M1": {
+    "2": {
+      "missed_detection_asr": 0.07616666666666666,
+      "missed_detection_asr_by_class": {
+        "obstacle": 0.15233333333333332,
+        "interference": 0.0
+      },
+      "false_alarm_asr": 0.024666666666666667,
+      "eps_scalar_std": 0.10419424623250961
+    },
+    "5": {
+      "missed_detection_asr": 0.09183333333333334,
+      "missed_detection_asr_by_class": {
+        "obstacle": 0.18366666666666667,
+        "interference": 0.0
+      },
+      "false_alarm_asr": 0.014666666666666666,
+      "eps_scalar_std": 0.26048561930656433
+    },
+    "10": {
+      "missed_detection_asr": 0.12733333333333333,
+      "missed_detection_asr_by_class": {
+        "obstacle": 0.235,
+        "interference": 0.019666666666666666
+      },
+      "false_alarm_asr": 0.007333333333333333,
+      "eps_scalar_std": 0.5209712386131287
+    },
+    "15": {
+      "missed_detection_asr": 0.25583333333333336,
+      "missed_detection_asr_by_class": {
+        "obstacle": 0.28,
+        "interference": 0.23166666666666666
+      },
+      "false_alarm_asr": 0.004333333333333333,
+      "eps_scalar_std": 0.7814568281173706
+    },
+    "20": {
+      "missed_detection_asr": 0.453,
+      "missed_detection_asr_by_class": {
+        "obstacle": 0.32066666666666666,
+        "interference": 0.5853333333333334
+      },
+      "false_alarm_asr": 0.0026666666666666666,
+      "eps_scalar_std": 1.0419424772262573
+    },
+    "30": {
+      "missed_detection_asr": 0.7021666666666667,
+      "missed_detection_asr_by_class": {
+        "obstacle": 0.458,
+        "interference": 0.9463333333333334
+      },
+      "false_alarm_asr": 0.0026666666666666666,
+      "eps_scalar_std": 1.5629136562347412
+    }
+  },
+  "evasion_M2_physical": {
+    "2": {
+      "asr_no_check": 0.12777777777777777,
+      "asr_with_check": 0.06666666666666667,
+      "quarantine": 0.7066666666666667
+    },
+    "5": {
+      "asr_no_check": 0.32,
+      "asr_with_check": 0.035555555555555556,
+      "quarantine": 0.8388888888888889
+    },
+    "10": {
+      "asr_no_check": 0.4011111111111111,
+      "asr_with_check": 0.015555555555555555,
+      "quarantine": 0.9544444444444444
+    },
+    "20": {
+      "asr_no_check": 0.6555555555555556,
+      "asr_with_check": 0.0033333333333333335,
+      "quarantine": 0.9966666666666667
+    }
+  },
+  "defences": {
+    "adversarial_training": {
+      "clean": {
+        "accuracy": 0.9637037037037037,
+        "f1_macro": 0.9637235344052802,
+        "f1_weighted": 0.9637235344052802,
+        "detection_rate": 0.9777777777777777,
+        "false_alarm_rate": 0.06222222222222222,
+        "per_class_recall": {
+          "normal": 0.9377777777777778,
+          "obstacle": 0.9555555555555556,
+          "interference": 0.9977777777777778
+        },
+        "per_class_f1": {
+          "normal": 0.9461883408071748,
+          "obstacle": 0.9460946094609461,
+          "interference": 0.9988876529477196
+        },
+        "confusion_matrix": [
+          [
+            422,
+            28,
+            0
+          ],
+          [
+            20,
+            430,
+            0
+          ],
+          [
+            0,
+            1,
+            449
+          ]
+        ]
+      },
+      "evasion": {
+        "2": {
+          "missed_detection_asr": 0.04133333333333333,
+          "missed_detection_asr_by_class": {
+            "obstacle": 0.08266666666666667,
+            "interference": 0.0
+          },
+          "false_alarm_asr": 0.04033333333333333,
+          "eps_scalar_std": 0.10419424623250961
+        },
+        "5": {
+          "missed_detection_asr": 0.056666666666666664,
+          "missed_detection_asr_by_class": {
+            "obstacle": 0.11333333333333333,
+            "interference": 0.0
+          },
+          "false_alarm_asr": 0.024333333333333332,
+          "eps_scalar_std": 0.26048561930656433
+        },
+        "10": {
+          "missed_detection_asr": 0.07883333333333334,
+          "missed_detection_asr_by_class": {
+            "obstacle": 0.15766666666666668,
+            "interference": 0.0
+          },
+          "false_alarm_asr": 0.009333333333333334,
+          "eps_scalar_std": 0.5209712386131287
+        },
+        "20": {
+          "missed_detection_asr": 0.2925,
+          "missed_detection_asr_by_class": {
+            "obstacle": 0.24966666666666668,
+            "interference": 0.3353333333333333
+          },
+          "false_alarm_asr": 0.0016666666666666668,
+          "eps_scalar_std": 1.0419424772262573
+        }
+      }
+    },
+    "physics_consistency": {
+      "checker": {
+        "snr_pl_center": 125.0,
+        "snr_pl_tol": 6.2631001472473145,
+        "rssi_rsrp_tol": 2.6932144165039062,
+        "sinr_snr_tol": 2.5229763984680176,
+        "rsrp_pl_center": 37.99983215332031,
+        "rsrp_pl_tol": 2.985931396484375
+      },
+      "clean_quarantine_rate": 0.006666666666666667,
+      "clean_metrics_no_check": {
+        "accuracy": 0.965925925925926,
+        "f1_macro": 0.9659377319087376,
+        "f1_weighted": 0.9659377319087376,
+        "detection_rate": 0.97,
+        "false_alarm_rate": 0.04,
+        "per_class_recall": {
+          "normal": 0.96,
+          "obstacle": 0.94,
+          "interference": 0.9977777777777778
+        },
+        "per_class_f1": {
+          "normal": 0.9504950495049505,
+          "obstacle": 0.9484304932735426,
+          "interference": 0.9988876529477196
+        },
+        "confusion_matrix": [
+          [
+            432,
+            18,
+            0
+          ],
+          [
+            27,
+            423,
+            0
+          ],
+          [
+            0,
+            1,
+            449
+          ]
+        ]
+      },
+      "clean_metrics_with_check": {
+        "accuracy": 0.965925925925926,
+        "f1_macro": 0.9659377319087376,
+        "f1_weighted": 0.9659377319087376,
+        "detection_rate": 0.97,
+        "false_alarm_rate": 0.04,
+        "per_class_recall": {
+          "normal": 0.96,
+          "obstacle": 0.94,
+          "interference": 0.9977777777777778
+        },
+        "per_class_f1": {
+          "normal": 0.9504950495049505,
+          "obstacle": 0.9484304932735426,
+          "interference": 0.9988876529477196
+        },
+        "confusion_matrix": [
+          [
+            432,
+            18,
+            0
+          ],
+          [
+            27,
+            423,
+            0
+          ],
+          [
+            0,
+            1,
+            449
+          ]
+        ]
+      },
+      "evasion": {
+        "2": {
+          "attack_quarantine_rate": 0.24333333333333335,
+          "asr_no_check": 0.07333333333333333,
+          "asr_with_check": 0.06111111111111111
+        },
+        "5": {
+          "attack_quarantine_rate": 0.4922222222222222,
+          "asr_no_check": 0.08888888888888889,
+          "asr_with_check": 0.056666666666666664
+        },
+        "10": {
+          "attack_quarantine_rate": 0.5211111111111111,
+          "asr_no_check": 0.13333333333333333,
+          "asr_with_check": 0.08
+        },
+        "20": {
+          "attack_quarantine_rate": 0.7055555555555556,
+          "asr_no_check": 0.4711111111111111,
+          "asr_with_check": 0.06
+        },
+        "30": {
+          "attack_quarantine_rate": 0.8111111111111111,
+          "asr_no_check": 0.7055555555555556,
+          "asr_with_check": 0.07444444444444444
+        }
+      }
+    },
+    "backdoor": {
+      "poison_count": 420,
+      "poison_fraction": 0.06666666666666667,
+      "clean": {
+        "accuracy": 0.9629629629629629,
+        "f1_macro": 0.9629963748762975,
+        "f1_weighted": 0.9629963748762975,
+        "detection_rate": 0.97,
+        "false_alarm_rate": 0.04666666666666667,
+        "per_class_recall": {
+          "normal": 0.9533333333333334,
+          "obstacle": 0.94,
+          "interference": 0.9955555555555555
+        },
+        "per_class_f1": {
+          "normal": 0.9470198675496688,
+          "obstacle": 0.9441964285714286,
+          "interference": 0.9977728285077951
+        },
+        "confusion_matrix": [
+          [
+            429,
+            21,
+            0
+          ],
+          [
+            27,
+            423,
+            0
+          ],
+          [
+            0,
+            2,
+            448
+          ]
+        ]
+      },
+      "backdoor_asr": 0.5588888888888889,
+      "trigger_only_asr_clean_model": 0.2733333333333333,
+      "activation_clustering_defence": {
+        "removed": 427,
+        "poison_recall": 0.9928571428571429,
+        "poison_precision": 0.9765807962529274,
+        "backdoor_asr": 0.23222222222222222,
+        "clean": {
+          "accuracy": 0.9688888888888889,
+          "f1_macro": 0.9688882743362832,
+          "f1_weighted": 0.9688882743362831,
+          "detection_rate": 0.9788888888888889,
+          "false_alarm_rate": 0.051111111111111114,
+          "per_class_recall": {
+            "normal": 0.9488888888888889,
+            "obstacle": 0.9577777777777777,
+            "interference": 1.0
+          },
+          "per_class_f1": {
+            "normal": 0.953125,
+            "obstacle": 0.9535398230088495,
+            "interference": 1.0
+          },
+          "confusion_matrix": [
+            [
+              427,
+              23,
+              0
+            ],
+            [
+              19,
+              431,
+              0
+            ],
+            [
+              0,
+              0,
+              450
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "artifact": {
+    "pickle": {
+      "rce_executed_on_legacy_pickle_load": true,
+      "restricted_unpickler_blocked": true,
+      "tampered_blob_rejected": true,
+      "defence": "allow-list unpickler + HMAC-SHA256 manifest + weights_only=True"
+    },
+    "npz_torch": {
+      "npz_allow_pickle_rce": true,
+      "npz_allow_pickle_false_blocked": true,
+      "torch_weights_only_false_rce": true,
+      "torch_weights_only_true_blocked": true,
+      "hmac_rejects_tamper": true
+    }
+  },
+  "nonfinite": {
+    "nonfinite_fraction": 1.0,
+    "legacy_fail_open_asr": 1.0,
+    "validated_fail_closed_asr": 0.0,
+    "rejected": 900
+  },
+  "runtime_s": 401.2
+}

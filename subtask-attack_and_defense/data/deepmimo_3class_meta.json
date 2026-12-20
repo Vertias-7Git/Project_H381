@@ -1,0 +1,27 @@
+{
+  "scenario": "asu_campus_3p5",
+  "frequency_mhz": 3500,
+  "n_samples": 9000,
+  "per_class_total": {
+    "0": 3000,
+    "1": 3000,
+    "2": 3000
+  },
+  "splits": {
+    "train": 6300,
+    "val": 1350,
+    "test": 1350
+  },
+  "noise_floor_dbm": -87.0,
+  "tx_eirp_dbm": 38.0,
+  "class_names": [
+    "normal",
+    "obstacle",
+    "interference"
+  ],
+  "label_rule": {
+    "normal": "LOS ray-tracing link, no injected interference",
+    "obstacle": "NLOS ray-tracing link (no LOS path)",
+    "interference": "LOS link + injected co-channel interferer, SIR ~ U(-5,10) dB"
+  }
+}

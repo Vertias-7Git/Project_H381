@@ -1,0 +1,140 @@
+{
+  "feats": [
+    "rssi",
+    "rsrp",
+    "path_loss",
+    "delay_spread",
+    "doppler",
+    "snr",
+    "sinr",
+    "rssi_rsrp",
+    "sinr_snr",
+    "snr_pl",
+    "rsrp_pl",
+    "log_ds",
+    "csi_papr",
+    "csi_peak",
+    "csi_nz",
+    "csi_ds",
+    "csi_first",
+    "csi_flat",
+    "csi_phasecv"
+  ],
+  "seeds": [
+    7,
+    17,
+    27,
+    37,
+    47
+  ],
+  "temperature": 0.5,
+  "threshold": 0.4600000000000001,
+  "test": {
+    "accuracy": 0.9748148148148148,
+    "f1_macro": 0.9748269623606326,
+    "f1_weighted": 0.9748269623606326,
+    "detection_rate": 0.98,
+    "false_alarm_rate": 0.03333333333333333,
+    "per_class_recall": {
+      "normal": 0.9666666666666667,
+      "obstacle": 0.96,
+      "interference": 0.9977777777777778
+    },
+    "per_class_f1": {
+      "normal": 0.9634551495016611,
+      "obstacle": 0.9621380846325167,
+      "interference": 0.9988876529477196
+    },
+    "confusion_matrix": [
+      [
+        435,
+        15,
+        0
+      ],
+      [
+        18,
+        432,
+        0
+      ],
+      [
+        0,
+        1,
+        449
+      ]
+    ],
+    "temperature": 0.5,
+    "threshold": 0.4600000000000001,
+    "ece": 0.009521693035408313
+  },
+  "operating_points": {
+    "0.1_f1": {
+      "tau": 0.4600000000000001,
+      "f1_macro": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333
+    },
+    "0.1_det": {
+      "tau": 0.21000000000000002,
+      "f1_macro": 0.9636989648042814,
+      "detection_rate": 0.9888888888888889,
+      "false_alarm_rate": 0.08444444444444445
+    },
+    "0.05_f1": {
+      "tau": 0.4600000000000001,
+      "f1_macro": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333
+    },
+    "0.05_det": {
+      "tau": 0.34,
+      "f1_macro": 0.9689064974548088,
+      "detection_rate": 0.9811111111111112,
+      "false_alarm_rate": 0.05333333333333334
+    },
+    "0.03_f1": {
+      "tau": 0.4600000000000001,
+      "f1_macro": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333
+    },
+    "0.03_det": {
+      "tau": 0.44000000000000006,
+      "f1_macro": 0.9748269623606326,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.03333333333333333
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 7,
+      "f1_macro": 0.9740871642713799,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.035555555555555556
+    },
+    {
+      "seed": 17,
+      "f1_macro": 0.9726073900502757,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.04
+    },
+    {
+      "seed": 27,
+      "f1_macro": 0.9741003767981958,
+      "detection_rate": 0.9811111111111112,
+      "false_alarm_rate": 0.035555555555555556
+    },
+    {
+      "seed": 37,
+      "f1_macro": 0.9740871642713799,
+      "detection_rate": 0.98,
+      "false_alarm_rate": 0.035555555555555556
+    },
+    {
+      "seed": 47,
+      "f1_macro": 0.9696644801281283,
+      "detection_rate": 0.9811111111111112,
+      "false_alarm_rate": 0.04888888888888889
+    }
+  ],
+  "ensemble_val_f1": 0.9770347405110882
+}

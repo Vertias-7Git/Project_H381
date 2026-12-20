@@ -1,0 +1,546 @@
+{
+  "0.8166666666666667_single7": {
+    "0.1_f1": {
+      "tau": 0.51,
+      "f1": 0.9637,
+      "det": 0.963,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.927,
+        "interference": 0.998
+      }
+    },
+    "0.1_det": {
+      "tau": 0.4,
+      "f1": 0.9637,
+      "det": 0.989,
+      "far": 0.084,
+      "rec": {
+        "normal": 0.916,
+        "obstacle": 0.978,
+        "interference": 0.998
+      }
+    },
+    "0.05_f1": {
+      "tau": 0.52,
+      "f1": 0.9622,
+      "det": 0.96,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.92,
+        "interference": 0.998
+      }
+    },
+    "0.05_det": {
+      "tau": 0.52,
+      "f1": 0.9622,
+      "det": 0.96,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.92,
+        "interference": 0.998
+      }
+    },
+    "0.03_f1": {
+      "tau": 0.61,
+      "f1": 0.9569,
+      "det": 0.944,
+      "far": 0.016,
+      "rec": {
+        "normal": 0.984,
+        "obstacle": 0.889,
+        "interference": 0.998
+      }
+    },
+    "0.03_det": {
+      "tau": 0.56,
+      "f1": 0.9577,
+      "det": 0.952,
+      "far": 0.029,
+      "rec": {
+        "normal": 0.971,
+        "obstacle": 0.904,
+        "interference": 0.998
+      }
+    }
+  },
+  "0.8133333333333334_ens5": {
+    "0.1_f1": {
+      "tau": 0.51,
+      "f1": 0.9637,
+      "det": 0.963,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.927,
+        "interference": 0.998
+      }
+    },
+    "0.1_det": {
+      "tau": 0.39,
+      "f1": 0.96,
+      "det": 0.989,
+      "far": 0.096,
+      "rec": {
+        "normal": 0.904,
+        "obstacle": 0.978,
+        "interference": 0.998
+      }
+    },
+    "0.05_f1": {
+      "tau": 0.51,
+      "f1": 0.9637,
+      "det": 0.963,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.927,
+        "interference": 0.998
+      }
+    },
+    "0.05_det": {
+      "tau": 0.51,
+      "f1": 0.9637,
+      "det": 0.963,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.927,
+        "interference": 0.998
+      }
+    },
+    "0.03_f1": {
+      "tau": 0.58,
+      "f1": 0.957,
+      "det": 0.949,
+      "far": 0.024,
+      "rec": {
+        "normal": 0.976,
+        "obstacle": 0.898,
+        "interference": 0.998
+      }
+    },
+    "0.03_det": {
+      "tau": 0.56,
+      "f1": 0.9577,
+      "det": 0.952,
+      "far": 0.029,
+      "rec": {
+        "normal": 0.971,
+        "obstacle": 0.904,
+        "interference": 0.998
+      }
+    }
+  },
+  "0.8077777777777778_single7": {
+    "0.1_f1": {
+      "tau": 0.5,
+      "f1": 0.9615,
+      "det": 0.964,
+      "far": 0.042,
+      "rec": {
+        "normal": 0.958,
+        "obstacle": 0.929,
+        "interference": 0.998
+      }
+    },
+    "0.1_det": {
+      "tau": 0.39,
+      "f1": 0.9615,
+      "det": 0.987,
+      "far": 0.087,
+      "rec": {
+        "normal": 0.913,
+        "obstacle": 0.973,
+        "interference": 0.998
+      }
+    },
+    "0.05_f1": {
+      "tau": 0.5,
+      "f1": 0.9615,
+      "det": 0.964,
+      "far": 0.042,
+      "rec": {
+        "normal": 0.958,
+        "obstacle": 0.929,
+        "interference": 0.998
+      }
+    },
+    "0.05_det": {
+      "tau": 0.48,
+      "f1": 0.9637,
+      "det": 0.971,
+      "far": 0.049,
+      "rec": {
+        "normal": 0.951,
+        "obstacle": 0.942,
+        "interference": 0.998
+      }
+    },
+    "0.03_f1": {
+      "tau": 0.57,
+      "f1": 0.9555,
+      "det": 0.946,
+      "far": 0.022,
+      "rec": {
+        "normal": 0.978,
+        "obstacle": 0.891,
+        "interference": 0.998
+      }
+    },
+    "0.03_det": {
+      "tau": 0.54,
+      "f1": 0.96,
+      "det": 0.957,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.913,
+        "interference": 0.998
+      }
+    }
+  },
+  "0.7955555555555556_ens5": {
+    "0.1_f1": {
+      "tau": 0.51,
+      "f1": 0.9622,
+      "det": 0.962,
+      "far": 0.036,
+      "rec": {
+        "normal": 0.964,
+        "obstacle": 0.924,
+        "interference": 0.998
+      }
+    },
+    "0.1_det": {
+      "tau": 0.4,
+      "f1": 0.963,
+      "det": 0.987,
+      "far": 0.082,
+      "rec": {
+        "normal": 0.918,
+        "obstacle": 0.973,
+        "interference": 0.998
+      }
+    },
+    "0.05_f1": {
+      "tau": 0.51,
+      "f1": 0.9622,
+      "det": 0.962,
+      "far": 0.036,
+      "rec": {
+        "normal": 0.964,
+        "obstacle": 0.924,
+        "interference": 0.998
+      }
+    },
+    "0.05_det": {
+      "tau": 0.51,
+      "f1": 0.9622,
+      "det": 0.962,
+      "far": 0.036,
+      "rec": {
+        "normal": 0.964,
+        "obstacle": 0.924,
+        "interference": 0.998
+      }
+    },
+    "0.03_f1": {
+      "tau": 0.54,
+      "f1": 0.96,
+      "det": 0.957,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.913,
+        "interference": 0.998
+      }
+    },
+    "0.03_det": {
+      "tau": 0.54,
+      "f1": 0.96,
+      "det": 0.957,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.913,
+        "interference": 0.998
+      }
+    }
+  },
+  "0.79_single7": {
+    "0.1_f1": {
+      "tau": 0.51,
+      "f1": 0.9615,
+      "det": 0.962,
+      "far": 0.038,
+      "rec": {
+        "normal": 0.962,
+        "obstacle": 0.924,
+        "interference": 0.998
+      }
+    },
+    "0.1_det": {
+      "tau": 0.39,
+      "f1": 0.9607,
+      "det": 0.983,
+      "far": 0.082,
+      "rec": {
+        "normal": 0.918,
+        "obstacle": 0.967,
+        "interference": 0.998
+      }
+    },
+    "0.05_f1": {
+      "tau": 0.51,
+      "f1": 0.9615,
+      "det": 0.962,
+      "far": 0.038,
+      "rec": {
+        "normal": 0.962,
+        "obstacle": 0.924,
+        "interference": 0.998
+      }
+    },
+    "0.05_det": {
+      "tau": 0.49,
+      "f1": 0.9608,
+      "det": 0.964,
+      "far": 0.044,
+      "rec": {
+        "normal": 0.956,
+        "obstacle": 0.929,
+        "interference": 0.998
+      }
+    },
+    "0.03_f1": {
+      "tau": 0.55,
+      "f1": 0.9563,
+      "det": 0.951,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.902,
+        "interference": 0.998
+      }
+    },
+    "0.03_det": {
+      "tau": 0.55,
+      "f1": 0.9563,
+      "det": 0.951,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.902,
+        "interference": 0.998
+      }
+    }
+  },
+  "0.7944444444444444_ens5": {
+    "0.1_f1": {
+      "tau": 0.51,
+      "f1": 0.9615,
+      "det": 0.962,
+      "far": 0.038,
+      "rec": {
+        "normal": 0.962,
+        "obstacle": 0.924,
+        "interference": 0.998
+      }
+    },
+    "0.1_det": {
+      "tau": 0.38,
+      "f1": 0.9593,
+      "det": 0.984,
+      "far": 0.089,
+      "rec": {
+        "normal": 0.911,
+        "obstacle": 0.969,
+        "interference": 0.998
+      }
+    },
+    "0.05_f1": {
+      "tau": 0.51,
+      "f1": 0.9615,
+      "det": 0.962,
+      "far": 0.038,
+      "rec": {
+        "normal": 0.962,
+        "obstacle": 0.924,
+        "interference": 0.998
+      }
+    },
+    "0.05_det": {
+      "tau": 0.49,
+      "f1": 0.9608,
+      "det": 0.964,
+      "far": 0.044,
+      "rec": {
+        "normal": 0.956,
+        "obstacle": 0.929,
+        "interference": 0.998
+      }
+    },
+    "0.03_f1": {
+      "tau": 0.55,
+      "f1": 0.9563,
+      "det": 0.951,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.902,
+        "interference": 0.998
+      }
+    },
+    "0.03_det": {
+      "tau": 0.55,
+      "f1": 0.9563,
+      "det": 0.951,
+      "far": 0.031,
+      "rec": {
+        "normal": 0.969,
+        "obstacle": 0.902,
+        "interference": 0.998
+      }
+    }
+  },
+  "0.7833333333333333_single7": {
+    "0.1_f1": {
+      "tau": 0.48,
+      "f1": 0.9748,
+      "det": 0.98,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.96,
+        "interference": 0.998
+      }
+    },
+    "0.1_det": {
+      "tau": 0.34,
+      "f1": 0.9644,
+      "det": 0.99,
+      "far": 0.084,
+      "rec": {
+        "normal": 0.916,
+        "obstacle": 0.98,
+        "interference": 0.998
+      }
+    },
+    "0.05_f1": {
+      "tau": 0.48,
+      "f1": 0.9748,
+      "det": 0.98,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.96,
+        "interference": 0.998
+      }
+    },
+    "0.05_det": {
+      "tau": 0.42,
+      "f1": 0.9682,
+      "det": 0.981,
+      "far": 0.056,
+      "rec": {
+        "normal": 0.944,
+        "obstacle": 0.962,
+        "interference": 0.998
+      }
+    },
+    "0.03_f1": {
+      "tau": 0.48,
+      "f1": 0.9748,
+      "det": 0.98,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.96,
+        "interference": 0.998
+      }
+    },
+    "0.03_det": {
+      "tau": 0.47,
+      "f1": 0.9748,
+      "det": 0.98,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.96,
+        "interference": 0.998
+      }
+    }
+  },
+  "0.8033333333333333_ens5": {
+    "0.1_f1": {
+      "tau": 0.48,
+      "f1": 0.9748,
+      "det": 0.98,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.96,
+        "interference": 0.998
+      }
+    },
+    "0.1_det": {
+      "tau": 0.34,
+      "f1": 0.9644,
+      "det": 0.99,
+      "far": 0.084,
+      "rec": {
+        "normal": 0.916,
+        "obstacle": 0.98,
+        "interference": 0.998
+      }
+    },
+    "0.05_f1": {
+      "tau": 0.48,
+      "f1": 0.9748,
+      "det": 0.98,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.96,
+        "interference": 0.998
+      }
+    },
+    "0.05_det": {
+      "tau": 0.42,
+      "f1": 0.9682,
+      "det": 0.981,
+      "far": 0.056,
+      "rec": {
+        "normal": 0.944,
+        "obstacle": 0.962,
+        "interference": 0.998
+      }
+    },
+    "0.03_f1": {
+      "tau": 0.48,
+      "f1": 0.9748,
+      "det": 0.98,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.96,
+        "interference": 0.998
+      }
+    },
+    "0.03_det": {
+      "tau": 0.47,
+      "f1": 0.9748,
+      "det": 0.98,
+      "far": 0.033,
+      "rec": {
+        "normal": 0.967,
+        "obstacle": 0.96,
+        "interference": 0.998
+      }
+    }
+  }
+}

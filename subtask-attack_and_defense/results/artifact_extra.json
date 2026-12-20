@@ -1,0 +1,7 @@
+{
+  "npz_allow_pickle_rce": true,
+  "npz_allow_pickle_false_blocked": true,
+  "torch_weights_only_false_rce": true,
+  "torch_weights_only_true_blocked": true,
+  "hmac_rejects_tamper": true
+}

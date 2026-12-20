@@ -1,0 +1,30 @@
+{
+  "2": {
+    "missed_detection_asr": 0.11466666666666667,
+    "by_class": {
+      "obstacle": 0.20933333333333334,
+      "interference": 0.02
+    }
+  },
+  "5": {
+    "missed_detection_asr": 0.2951666666666667,
+    "by_class": {
+      "obstacle": 0.221,
+      "interference": 0.36933333333333335
+    }
+  },
+  "10": {
+    "missed_detection_asr": 0.3923333333333333,
+    "by_class": {
+      "obstacle": 0.272,
+      "interference": 0.5126666666666667
+    }
+  },
+  "20": {
+    "missed_detection_asr": 0.6428333333333334,
+    "by_class": {
+      "obstacle": 0.4666666666666667,
+      "interference": 0.819
+    }
+  }
+}
