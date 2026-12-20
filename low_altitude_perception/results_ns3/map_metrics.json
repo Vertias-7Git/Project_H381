@@ -1,0 +1,7 @@
+{
+  "coverage_single_station": 0.2104,
+  "coverage_multi_station_4": 0.8584,
+  "map_mae": 0.0978576218746227,
+  "map_rmse": 0.3015720426956839,
+  "spatial_reconstruction_error_m": 2.412576341565471
+}

@@ -1,0 +1,12 @@
+{
+  "project": "Low-Altitude Wireless Environment Perception",
+  "data_source": "NS-3 MANET simulation",
+  "run_time": "2026-10-25 16:42:36",
+  "accuracy": "92.88%",
+  "recall_weighted": "92.88%",
+  "f1_weighted": "0.9286",
+  "coverage_4station": "85.8%",
+  "spatial_error": "2.41 m",
+  "train_samples": 35856,
+  "test_samples": 8964
+}

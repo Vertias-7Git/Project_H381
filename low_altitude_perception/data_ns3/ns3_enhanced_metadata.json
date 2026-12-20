@@ -1,0 +1,83 @@
+{
+  "source": "NS-3 low-altitude-manet-ai3 (enhanced to 4 scenarios × 3 bands)",
+  "base_stations": [
+    [
+      10.0,
+      0.0,
+      50.0
+    ],
+    [
+      252.5,
+      250.0,
+      30.0
+    ],
+    [
+      60.0,
+      0.0,
+      50.0
+    ],
+    [
+      10.0,
+      50.0,
+      50.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "band_config": {
+    "sub_6ghz": {
+      "band_name": "Sub-6GHz",
+      "freq_mhz": 3500,
+      "wavelength_m": 0.0857
+    },
+    "mmwave_28": {
+      "band_name": "28GHz毫米波",
+      "freq_mhz": 28000,
+      "wavelength_m": 0.0107
+    },
+    "mmwave_60": {
+      "band_name": "60GHz毫米波",
+      "freq_mhz": 60000,
+      "wavelength_m": 0.005
+    }
+  },
+  "env_states": {
+    "0": {
+      "name": "normal",
+      "desc": "正常环境（视距传播）"
+    },
+    "1": {
+      "name": "obstacle",
+      "desc": "障碍遮挡（建筑物阻挡）"
+    },
+    "2": {
+      "name": "interference",
+      "desc": "同频干扰（电磁干扰）"
+    },
+    "3": {
+      "name": "rain",
+      "desc": "降雨扰动（雨衰影响）"
+    }
+  },
+  "n_samples_total": 44820,
+  "n_train": 35856,
+  "n_test": 8964,
+  "env_distribution": {
+    "interference": 11205,
+    "rain": 11205,
+    "normal": 11205,
+    "obstacle": 11205
+  },
+  "band_distribution": {
+    "sub_6ghz": 14940,
+    "mmwave_60": 14940,
+    "mmwave_28": 14940
+  },
+  "los_distribution": {
+    "LoS": 42753,
+    "NLoS": 2067
+  }
+}
